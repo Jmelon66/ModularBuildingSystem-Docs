@@ -1,0 +1,9 @@
+# Documentation virtual environment
+.venv/
+.history/
+# Generated MkDocs website
+site/
+
+# Python cache
+__pycache__/
+*.pyc

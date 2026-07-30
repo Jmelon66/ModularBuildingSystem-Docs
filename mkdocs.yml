@@ -1,0 +1,111 @@
+site_name: Modular Building System
+site_description: Modular Building System Unreal Engine 插件文档
+site_author: Zhiying Li
+
+docs_dir: docs
+
+dev_addr: 127.0.0.1:8001
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+plugins:
+  - search
+
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+
+      languages:
+        - locale: zh
+          default: true
+          name: 简体中文
+          build: true
+
+        - locale: en
+          name: English
+          build: true
+          site_description: Modular Building System Unreal Engine Plugin Documentation
+
+          nav_translations:
+            首页: Home
+
+            入门: Getting Started
+            插件概述: Overview
+            安装插件: Installation
+            快速开始: Quick Start
+
+            项目配置: Project Setup
+            插件设置: Plugin Settings
+            碰撞配置: Collision Profiles
+
+            核心概念: Core Concepts
+            建筑数据资产: Building Data Assets
+            建筑实体: Building Entities
+            Chunk 系统: Chunk System
+
+            建筑系统: Building System
+            吸附系统: Snapping System
+            结构支撑与坍塌: Structural Support and Collapse
+            建筑特效: Building Effects
+            成本系统: Cost System
+            存档与恢复: Save and Load
+
+            API 参考: API Reference
+            数据结构: Data Structures
+
+nav:
+  - 首页: index.md
+
+  - 入门:
+      - 插件概述: getting-started/overview.md
+      - 安装插件: getting-started/installation.md
+      - 快速开始: getting-started/quick-start.md
+
+  - 项目配置:
+      - 插件设置: project-setup/plugin-settings.md
+      - 碰撞配置: project-setup/collision-profiles.md
+
+  - 核心概念:
+      - 建筑数据资产: core-concepts/building-data-assets.md
+      - 建筑实体: core-concepts/building-entities.md
+      - Chunk 系统: advanced/chunk-system.md
+
+  - 建筑系统:
+      - 吸附系统: building-system/snapping.md
+      - 结构支撑与坍塌: building-system/structural-support.md
+      - 建筑特效: building-system/building-effects.md
+      - 成本系统: building-system/cost-system.md
+      - 存档与恢复: building-system/save-and-load.md
+
+  - API 参考:
+      - Building Subsystem: api/building-subsystem.md
+      - Building Build Component: api/building-build-component.md
+      - Building World Subsystem: api/building-world-subsystem.md
+      - Building Cost Evaluator: api/building-cost-evaluator.md
+      - Building Utils: api/building-utils.md
+      - Interface: api/interfaces.md
+      - 数据结构:
+          - Building Entity Types: api/building-entity-types.md
+          - Building Cost Types: api/building-cost-types.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
