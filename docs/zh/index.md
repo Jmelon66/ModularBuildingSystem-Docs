@@ -4,7 +4,7 @@
 
 插件以建筑实体、Chunk 管理和 HISM 批量渲染为基础，支持静态建筑模块与独立 Actor 建筑混合使用。
 
-![Home](../../assets/images/Home.png)
+![Home](../assets/images/Home.png)
 
 ## 主要功能
 

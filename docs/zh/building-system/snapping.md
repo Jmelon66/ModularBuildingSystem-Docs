@@ -205,7 +205,7 @@ Groups = Horizontal, Decoration
 
 Snap 相关接口主要位于 `Building Build Component`。
 
-请参阅 [吸附候选接口](../api/building-build-component.md#吸附候选接口)。
+请参阅 [吸附候选接口](../api/building-build-component.md#snap-candidate-api )。
 
 ## 常见问题
 

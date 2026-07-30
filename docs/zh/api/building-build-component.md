@@ -403,7 +403,7 @@ EBuildingAimMode GetBuildingAimMode() const;
 
 默认值在组件初始化时从插件设置读取。
 
-## 吸附候选接口
+## 吸附候选接口 { #snap-candidate-api }
 
 | 接口 | 说明 |
 |---|---|
@@ -674,5 +674,3 @@ UI 配置请参阅 [插件设置](../project-setup/plugin-settings.md)。
 - [建筑数据资产](../core-concepts/building-data-assets.md)
 - [吸附系统](../building-system/snapping.md)
 - [建筑成本系统](../building-system/cost-system.md)
-- [多人配置](../project-setup/multiplayer-setup.md)
-
