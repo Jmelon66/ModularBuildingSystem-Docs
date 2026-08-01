@@ -139,8 +139,9 @@ For the complete process, see [Structural Support and Collapse](../building-syst
 | `Max Build Distance` | `1500 cm` | The maximum distance for building, selecting, moving, and editing buildings. |
 | `Min Build Distance` | `100 cm` | The minimum distance between the Ghost and the building initiator. |
 | `Build Distance Step` | `50 cm` | The distance moved each time the Ghost distance is adjusted. |
-| `Safety Gap` | `0.1 cm` | The safety gap preserved after position correction. |
-| `Ghost Query Clearance Bias` | `0.1 cm` | The clearance bias used by Ghost space queries. |
+| `Build Height Step` | `0.5 cm` | The distance moved each time the Ghost Height is adjusted. |
+| `Safety Gap` | `0.5 cm` | The safety gap preserved after position correction. |
+| `Ghost Query Clearance Bias` | `0.5 cm` | The clearance bias used by Ghost space queries. |
 
 If there are no edge-collision issues or floating-point misclassifications, keeping the default tolerances is recommended.
 
@@ -204,8 +205,9 @@ For more information, see [Chunk System](../advanced/chunk-system.md).
 | Placement | `Max Build Distance` | `1500 cm` |
 | Placement | `Min Build Distance` | `100 cm` |
 | Placement | `Build Distance Step` | `50 cm` |
-| Placement | `Safety Gap` | `0.1 cm` |
-| Placement | `Ghost Query Clearance Bias` | `0.1 cm` |
+| Placement | `Build Height Step` | `0.5 cm` |
+| Placement | `Safety Gap` | `0.5 cm` |
+| Placement | `Ghost Query Clearance Bias` | `0.5 cm` |
 | Effects | `Default Effect Set` | `None` |
 | Cost | `Default Evaluators` | Empty |
 | Chunk | `Chunk Size` | `1000 cm` |

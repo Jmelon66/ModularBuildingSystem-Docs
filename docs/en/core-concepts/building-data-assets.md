@@ -24,6 +24,12 @@ Right-click a `Static Mesh` and select the plugin-provided `Create Asset` option
 After creation, move the assets into a directory configured for scanning by Asset Manager.
 
 ![Quick Creation](../../assets/images/core-concepts/building-data-assets_QuickCreate.png)
+!!! warning "Thumbnail Issues"
+    Generated asset thumbnails may occasionally appear incomplete, partially black, or without the correct material rendering. This usually occurs because UE has not yet finished compiling the required materials, shaders, or lighting resources.
+    ```
+    Open the corresponding Static Mesh in the `Static Mesh Editor`, 
+    wait for compilation to finish, and then generate the thumbnail again.
+    ```
 
 ### Manual Creation
 
@@ -35,6 +41,7 @@ Add → Miscellaneous → Data Asset → Building Data Asset
 
 The following sections describe each setting in the order shown in the asset's Details panel.
 
+![building-data-assets](../../assets/images/core-concepts/building-data-assets.png)
 ## UI
 
 Controls how the building is displayed in the building menu.

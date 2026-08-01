@@ -62,6 +62,13 @@ It is used to:
 
 In most cases, you can use the building's actual Static Mesh.
 
+!!! note "Preview Material"
+    To display the building placement state using colors—for example, green for valid placement and red for invalid placement—connect the `MF_MBS_VisualStateTint` material function to the material’s `Emissive Color` input
+![Tint Material](../../assets/images/project-setup/plugin-settings/Tint-Material.png)
+
+For more information, see [Visual](../project-setup/plugin-settings.md#visual).
+
+
 ## 4. Add the Building Component
 
 Add the following component to the player character or building Pawn:

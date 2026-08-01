@@ -62,6 +62,12 @@
 
 通常可以直接使用建筑的实际 Static Mesh。
 
+!!! note "预览材质"
+     如需在建筑预览时显示放置状态，例如绿色表示可放置、红色表示不可放置，请在 Mesh 材质中将材质函数 `MF_MBS_VisualStateTint` 连接到 `Emissive Color`。
+![Tint Material](../../assets/images/project-setup/plugin-settings/Tint-Material.png)
+
+具体请参阅 [Visual](../project-setup/plugin-settings.md#visual)。
+
 ## 4. 添加建造组件
 
 在玩家角色或建造 Pawn 中添加：
@@ -97,7 +103,6 @@ Building Build Component
 
 ![Input](../../assets/images/getting-started/quick-start-BuildApi.png)
 
-
 ## 6. 检查建筑预览
 
 进入建造模式并选择建筑后，系统会自动执行：
@@ -109,8 +114,6 @@ Building Build Component
 
 吸附功能需要先配置 [吸附系统](../building-system/snapping.md)。
 
-!!! note "预览材质"
-    可将材质函数 `MF_MBS_VisualStateTint` 连接到 `Emissive Color`，快速显示默认预览状态。
 
 ## 7. 确认建造
 

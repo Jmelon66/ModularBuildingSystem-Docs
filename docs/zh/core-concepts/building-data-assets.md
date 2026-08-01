@@ -25,6 +25,12 @@ BDA_Workbench
 
 ![快速创建](../../assets/images/core-concepts/building-data-assets_QuickCreate.png)
 
+!!! warning "缩略图异常"
+    创建的资产缩略图偶尔可能出现显示不完整、局部发黑或材质未正确渲染等情况。这通常是因为 UE 尚未完成相关材质、着色器或光照资源的编译。
+    ```
+    可先双击打开对应的 Static Mesh，进入 `Static Mesh Editor`，等待编译完成后，再重新生成缩略图。
+    ```
+
 ### 手动创建
 
 在 Content Browser 中选择：
@@ -34,6 +40,8 @@ Add → Miscellaneous → Data Asset → Building Data Asset
 ```
 
 下面按照资产 Details 面板中的显示顺序介绍各项设置。
+
+![building-data-assets](../../assets/images/core-concepts/building-data-assets.png)
 
 ## UI
 

@@ -139,8 +139,9 @@ Socket、分组和方向设置请参阅 [吸附系统](../building-system/snappi
 | `Max Build Distance` | `1500 cm` | 建造、选择、移动和编辑建筑的最大距离。 |
 | `Min Build Distance` | `100 cm` | Ghost 与建造发起者之间的最小距离。 |
 | `Build Distance Step` | `50 cm` | 每次调整 Ghost 距离时的移动量。 |
-| `Safety Gap` | `0.1 cm` | 位置修正后保留的安全间隙。 |
-| `Ghost Query Clearance Bias` | `0.1 cm` | Ghost 空间查询使用的净空偏移。 |
+| `Build Height Step` | `0.5 cm` | 每次调整 Ghost 高度时的移动量。 |
+| `Safety Gap` | `0.5 cm` | 位置修正后保留的安全间隙。 |
+| `Ghost Query Clearance Bias` | `0.5 cm` | Ghost 空间查询使用的净空偏移。 |
 
 没有出现边缘碰撞或浮点误判时，建议保留默认容差。
 
@@ -204,8 +205,9 @@ Evaluator 按 `Cost Type Tag` 精确匹配，不会自动匹配父标签或子�
 | Placement | `Max Build Distance` | `1500 cm` |
 | Placement | `Min Build Distance` | `100 cm` |
 | Placement | `Build Distance Step` | `50 cm` |
-| Placement | `Safety Gap` | `0.1 cm` |
-| Placement | `Ghost Query Clearance Bias` | `0.1 cm` |
+| Placement | `Build Height Step` | `0.5 cm` |
+| Placement | `Safety Gap` | `0.5 cm` |
+| Placement | `Ghost Query Clearance Bias` | `0.5 cm` |
 | Effects | `Default Effect Set` | `None` |
 | Cost | `Default Evaluators` | 空 |
 | Chunk | `Chunk Size` | `1000 cm` |
