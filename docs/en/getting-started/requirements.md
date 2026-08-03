@@ -4,7 +4,7 @@ Before installing the plugin, make sure that your project meets the following re
 
 ## Unreal Engine
 
-* Currently supported version: **Unreal Engine 5.7**
+* Currently supported version: **Unreal Engine 5.4-5.8**
 * It is recommended to use the same engine version as the plugin release.
 * For compatibility with other engine versions, refer to the Fab product page or the plugin changelog.
 

@@ -10,7 +10,7 @@
 
 | 项目               | 要求                |
 | ---------------- | ----------------- |
-| Unreal Engine    | Unreal Engine 5.7 |
+| Unreal Engine    | Unreal Engine 5.4-5.8 |
 | 项目类型             | Blueprint 或 C++   |
 | 插件类型             | Runtime Plugin    |
 | 操作系统             | Windows           |

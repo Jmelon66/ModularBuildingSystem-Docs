@@ -10,7 +10,7 @@ The plugin's core systems are implemented in C++, but the standard workflow supp
 
 | Item | Requirement |
 |---|---|
-| Unreal Engine | Unreal Engine 5.7 |
+| Unreal Engine | Unreal Engine 5.4-5.8 |
 | Project Type | Blueprint or C++ |
 | Plugin Type | Runtime Plugin |
 | Operating System | Windows |
