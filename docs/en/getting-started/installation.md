@@ -24,6 +24,18 @@ The plugin's core systems are implemented in C++, but the standard workflow supp
 
 ---
 
+## Plugin Dependencies
+
+The plugin uses several built-in Unreal Engine modules, including:
+
+* Gameplay Tags
+* Niagara
+* Networking
+* Hierarchical Instanced Static Mesh
+* StructUtils: Required only for Unreal Engine 5.4. StructUtils is a built-in Unreal Engine plugin. In Unreal Engine 5.5 and later, the required struct utilities are provided by CoreUObject.
+
+These dependencies are loaded automatically by the plugin modules. Under normal installation conditions, the project's `Build.cs` file does not need to be modified manually.
+
 ## Installing Through Fab
 
 After obtaining the plugin through Fab, install it for the corresponding Unreal Engine version.

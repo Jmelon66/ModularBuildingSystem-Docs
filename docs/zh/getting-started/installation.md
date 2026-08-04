@@ -23,6 +23,18 @@
 
 ---
 
+## 插件依赖
+
+插件内部使用了部分 Unreal Engine 内置模块，例如：
+
+* Gameplay Tags
+* Niagara
+* Networking
+* Hierarchical Instanced Static Mesh
+
+5.4 需要StructUtils
+这些依赖会由插件模块自动加载，正常安装时不需要手动修改项目的 `Build.cs`。
+
 ## 通过 Fab 安装
 
 通过 Fab 获取插件后，需要先将插件安装到对应的 Unreal Engine 版本。

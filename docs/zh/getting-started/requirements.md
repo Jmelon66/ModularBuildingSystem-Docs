@@ -56,6 +56,7 @@
 * Networking
 * Hierarchical Instanced Static Mesh
 
+5.4 需要StructUtils
 这些依赖会由插件模块自动加载，正常安装时不需要手动修改项目的 `Build.cs`。
 
 项目仍需要根据实际功能配置：
