@@ -34,3 +34,5 @@ New users are advised to read the following pages in order:
 
 !!! note "Development Status"
     The documentation and example project are still being improved. For the latest feature information, refer to the plugin changelog and known limitations.
+
+If you have any questions, please feel free to contact me via QQ 3565847501 at any time! 😊
